@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "shalldlc",
+  "version": "1.0.0",
+  "name": "ShallDLC",
+  "description": "ShallDLC visual client",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.shalldlc.ShallDLC"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*" },
+  "recommends": { "sodium": "*"
+  }
+}
